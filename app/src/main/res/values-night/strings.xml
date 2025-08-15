@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation -->
+    <string name="horoscope">Horoscope</string>
+    <string name="luck">Luck</string>
+    <string name="palmistry">Palmistry</string>
+</resources>
